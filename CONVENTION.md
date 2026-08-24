@@ -122,15 +122,23 @@ PR 제목은 `[TYPE] 작업 내용` 형식을 사용합니다.
 [FEAT] 로그인 기능 구현
 [BUG] 이메일 인증 실패 수정
 [REFACTOR] 인증 서비스 로직 분리
+[CHORE] CI 설정 추가
 ```
 
 - PR 제목에는 Issue 번호를 작성하지 않습니다.
 - 관련 Issue는 PR 본문에 `Closes #12`로 연결합니다.
 - PR 대상 브랜치는 `develop`입니다.
-- 작업 내용, 주요 변경 사항, 테스트 결과를 작성합니다.
-- 최소 1명의 팀원이 리뷰한 뒤 Merge합니다.
+- PR 본문에 작업 내용, Issue 번호, 리뷰 요청 사항, 참고 사항을 작성합니다.
+- `FE`와 `BE`를 혼자 개발하는 경우에는 GitHub Copilot 또는 다른 AI 코드 리뷰를 최소 1회 요청합니다.
+- AI 리뷰 의견은 자동으로 정답 처리하지 않고, 작성자가 코드와 테스트를 확인한 뒤 반영 여부를 판단합니다.
+- 새 커밋을 Push한 후에는 필요하면 AI 재리뷰를 요청합니다.
+- API, DB Schema, 인증·보안, AI Input/Output, 배포 설정 변경은 가능하면 관련 팀원에게도 확인을 요청합니다.
 - `feat/* → develop`은 Squash and Merge를 기본으로 합니다.
 - Merge 후 작업 브랜치를 삭제합니다.
+
+### GitHub Copilot 리뷰 요청
+
+PR 오른쪽의 `Reviewers`에서 `Copilot`을 선택하여 리뷰를 요청합니다. 자동 리뷰를 사용하는 저장소는 새 Push도 다시 확인하도록 `Review new pushes`를 활성화합니다.
 
 ## 6. 변경 전 공유 필수 항목
 
