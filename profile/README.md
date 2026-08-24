@@ -77,10 +77,10 @@ Database
 
 '''
 
-## 🛠 Tech Stack
+🛠 Tech Stack
 Frontend
 - React
-- TypeScript
+- Vite
 Backend
 - Java
 - Spring Boot
