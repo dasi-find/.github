@@ -75,7 +75,9 @@ Preprocessing
   ↓
 Database
 
-🛠 Tech Stack
+'''
+
+## 🛠 Tech Stack
 Frontend
 - React
 - TypeScript
