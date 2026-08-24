@@ -74,6 +74,7 @@ Data Collector
 Preprocessing
   ↓
 Database
+
 🛠 Tech Stack
 Frontend
 - React
@@ -82,6 +83,7 @@ Backend
 - Java
 - Spring Boot
 - MySQL
+
 AI
 - Python
 - FastAPI
@@ -89,14 +91,17 @@ AI
 - Text Embedding
 - Similarity Matching
 - Candidate Ranking
+
 Data
 - Python
 - 경찰청 습득물 Open API
 - Data Preprocessing
+
 Infra
 - Docker
 - AWS
 - GitHub Actions
+
 🌿 Git Flow
 모든 Repository는 동일한 Git Flow 규칙을 사용합니다.
 main
@@ -110,6 +115,7 @@ feature/*
 develop
    ↓
 main
+
 🌳 Branch 역할
 main
 실제 배포 및 최종 제출 가능한 안정적인 버전을 관리합니다.
@@ -117,6 +123,7 @@ main
 - develop 브랜치에서 Pull Request를 통해서만 Merge
 - 테스트 및 검증이 완료된 코드만 반영
 - 배포 가능한 상태 유지
+
 develop
 개발이 완료된 기능들이 통합되는 브랜치입니다.
 - 기본 개발 브랜치
@@ -124,6 +131,7 @@ develop
 - feature/* 브랜치에서 Pull Request를 통해 Merge
 - 통합 테스트 진행
 - 기능 간 연동 확인
+
 feature/*
 각 기능을 개발하는 브랜치입니다.
 브랜치명은 아래 형식을 사용합니다.
@@ -143,6 +151,7 @@ feature/ai-candidate-ranking
 
 feature/data-police-api
 feature/data-preprocessing
+
 🌱 Branch 생성 규칙
 모든 기능 개발은 최신 develop 브랜치를 기준으로 시작합니다.
 git checkout develop
@@ -153,6 +162,7 @@ git add .
 git commit -m "feat: 로그인 API 구현"
 git push origin feature/be-auth
 이후 GitHub에서 develop 브랜치로 Pull Request를 생성합니다.
+
 ✍️ Commit Convention
 커밋 메시지는 아래 형식을 사용합니다.
 type: 작업 내용
@@ -197,6 +207,7 @@ fix: 이메일 인증번호 검증 오류 수정
 3. 의미 있는 작업 단위로 Commit합니다.
 너무 작은 단위로 Commit하지 않고,
 하나의 기능 또는 의미 있는 수정이 완료됐을 때 Commit합니다.
+
 🚀 Push 규칙
 모든 기능 개발은 feature/* 브랜치에서 진행합니다.
 git checkout develop
@@ -211,6 +222,7 @@ git push origin feature/be-search-card
 main
 develop
 반드시 Pull Request를 통해 Merge합니다.
+
 🔀 Pull Request 규칙
 Merge 방향
 feature/*
@@ -228,11 +240,13 @@ develop
    ↓
  main
 서비스가 안정화되고 테스트가 완료된 경우에만 main으로 Pull Request를 생성합니다.
+
 📋 Pull Request 제목
 Commit Convention과 동일한 형식을 사용합니다.
 feat: 로그인 기능 구현
 fix: AI 후보 매칭 오류 수정
 refactor: 수색카드 서비스 구조 개선
+
 📝 Pull Request 내용
 PR에는 최소 아래 내용을 작성합니다.
 ## 📌 작업 내용
@@ -266,6 +280,7 @@ PR에는 최소 아래 내용을 작성합니다.
 - API 변경사항이 공유되었는가
 - DB Schema 변경사항이 공유되었는가
 - AI Input / Output 변경사항이 공유되었는가
+
 🔧 Merge 규칙
 feature/* → develop Merge는 기본적으로 다음 방식을 사용합니다.
 Squash and Merge
@@ -275,11 +290,7 @@ Git History를 깔끔하게 유지합니다.
 feat: 로그인 기능 구현
 feat: 수색카드 등록 기능 구현
 fix: AI 후보 매칭 오류 수정
-🗑 Branch 삭제
-Pull Request가 Merge되면 사용이 끝난 Feature Branch는 삭제합니다.
-Local Branch 삭제:
-git branch -d feature/be-auth
-Remote Branch도 GitHub에서 삭제합니다.
+
 ⚠️ 작업 시작 전 필수
 작업을 시작하기 전에 항상 최신 develop을 반영합니다.
 git checkout develop
@@ -299,6 +310,7 @@ feature/be-auth
 develop
    ↓
 feature/be-search-card
+
 🔥 Conflict 발생 시
 다른 팀원의 코드가 먼저 develop에 Merge되었다면 먼저 최신 develop을 반영합니다.
 git checkout develop
@@ -310,6 +322,7 @@ Conflict를 해결한 뒤:
 git add .
 git commit -m "chore: develop 브랜치 병합 충돌 해결"
 git push origin feature/be-auth
+
 🚨 금지 사항
 아래 작업은 팀원과 공유 없이 진행하지 않습니다.
 - main 직접 Push
